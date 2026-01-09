@@ -1,0 +1,60 @@
+## =========================
+## Build & Compile nəticələri
+## =========================
+bin/
+obj/
+
+## =========================
+## Visual Studio / IDE
+## =========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## =========================
+## VS Code / Rider
+## =========================
+.vscode/
+.idea/
+
+## =========================
+## Publish / Output
+## =========================
+publish/
+out/
+
+## =========================
+## NuGet
+## =========================
+*.nupkg
+*.snupkg
+
+## =========================
+## Logs & Temp fayllar
+## =========================
+*.log
+*.tmp
+*.temp
+
+## =========================
+## OS faylları
+## =========================
+Thumbs.db
+.DS_Store
+
+## =========================
+## ASP.NET Core / Config / Secrets
+## =========================
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## HTTPS / Certificates
+*.pfx
+
+## =========================
+## Test nəticələri
+## =========================
+TestResults/
